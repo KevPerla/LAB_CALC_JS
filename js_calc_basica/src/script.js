@@ -59,7 +59,6 @@ class Calculadora {
     elejirOperacion(operacion) {
         // No hacer nada si no hay valor actual ingresado
         if (this.valorActual === '') return
-        // Si ya hay un valor previo, calcular el resultado de la operación anterior
         if (this.valorPrevio !== '' && !this.igual) {
             this.calcular()
         }
@@ -175,7 +174,6 @@ class Calculadora {
     actualizarPantalla() {
         // Muestra el valor actual formateado en el display principal
         this.valorActualTextElement.innerText = this.obtenerNumero(this.valorActual)
-        // Si hay una operación seleccionada, muestra el valor previo y la operación
         this.valorPrevioTextElement.innerText = this.valorPrevio
         this.valorActualTextElement.scrollLeft = this.valorActualTextElement.scrollWidth
     }
